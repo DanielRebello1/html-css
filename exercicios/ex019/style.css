@@ -1,0 +1,39 @@
+/* 
+ Em HTML é id = em CSS é #
+ Em HTML é class = em CSS é .
+*/
+
+body{
+    background-color: #c1f3c1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color:  #125612;
+}
+
+#principal{
+    text-align: center;
+    color: #fff;
+    background-color: #125612;
+}
+
+h2{
+    color:  #498349;
+}
+
+.basico{
+    color: #498349;
+}
+
+.intermediario{
+    color: #7a8349;
+}
+
+.avancado{
+    color: #834949;
+}
+
+.destaque{
+    background-color: #c2c26079;
+}
