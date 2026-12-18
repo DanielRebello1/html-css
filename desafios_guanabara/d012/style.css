@@ -1,0 +1,152 @@
+/*Configurações Gerais*/
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+:root{
+    --fonte00: "Passion One", sans-serif;
+    --fonte01: 'Sriracha', cursive;
+    --fonte02: Arial, Helvetica, sans-serif;
+}
+
+p{
+    font-family: var(--fonte02);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*Header*/
+
+header{
+    background-color: #000000;
+    text-align: center;
+    color: #ffffff;
+    height: 100px;
+    padding: 15px;
+}
+
+header h1{
+    font-family: var(--fonte00);
+    text-transform: uppercase;
+    font-size: 3.5em;
+    margin-top: 10px;
+}
+
+
+header a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+header a:hover{
+    text-decoration: underline;
+}
+
+/*Main*/
+
+main p{
+    font-family: var(--fonte01);
+    padding: 20px;
+    margin: 40px 0px 40px 0px;
+    font-size: 1.7em;
+}
+
+/*Article*/
+
+article{
+    color: white;
+    text-shadow: 1px 1px rgba(0, 0, 0, 0.5);
+}
+
+article p{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.q1{
+    background: black url(imagens/background001.jpg) right center/cover no-repeat fixed;
+    position: relative;
+    height: 98vh;
+
+}
+
+.q1 p{
+    width: 320px;
+    margin: 0;
+    position: absolute;
+    top: 15%;
+    left: 1%;
+}
+    
+.q2{
+    background: black url(imagens/background002.jpg) right center/cover no-repeat fixed;
+    position: relative;
+    height: 98vh;
+}
+
+.q2 p{
+    width: 320px;
+    margin: 0;
+    position: absolute;
+    top: 15%;
+    left: 1%;
+}
+
+/*Footer*/
+
+footer{
+    text-align: center;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    font-size: 1.2em;
+    line-height: 1.2em;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+/*Media Query*/
+
+@media (max-width: 400px){
+
+    header h1{
+        font-size: 2.5em;
+    }
+
+    header p{
+        font-size: 1.3em;
+    }
+
+    main p{
+        font-size: 1.5em;
+    }
+
+    .q1{
+        height: 60vh;
+    }
+
+    .q2{
+        height: 60vh;
+    }
+
+    .q1 p{
+    width: 285px;
+    }
+
+    .q2 p{
+    width: 285px;
+    }
+
+
+}
