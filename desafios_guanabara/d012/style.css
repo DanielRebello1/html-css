@@ -55,14 +55,14 @@ main p{
     font-size: 1.7em;
 }
 
-/*Article*/
+/*Section*/
 
-article{
+section{
     color: white;
     text-shadow: 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-article p{
+section p{
     background-color: rgba(0, 0, 0, 0.5);
 }
 
