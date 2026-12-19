@@ -18,23 +18,29 @@ p{
     padding: 0;
 }
 
+body, html{
+    min-height: 100vh;
+}
+
 /*Header*/
 
 header{
     background-color: #000000;
     text-align: center;
     color: #ffffff;
-    height: 100px;
     padding: 15px;
 }
 
 header h1{
     font-family: var(--fonte00);
-    text-transform: uppercase;
+    font-variant: small-caps;
     font-size: 3.5em;
-    margin-top: 10px;
+    padding-top: 30px;
 }
 
+header p{
+    padding-bottom: 30px;
+}
 
 header a{
     text-decoration: none;
@@ -50,9 +56,10 @@ header a:hover{
 
 main p{
     font-family: var(--fonte01);
-    padding: 20px;
+    padding-left: 30px;
     margin: 40px 0px 40px 0px;
     font-size: 1.7em;
+    line-height: 2.5em;
 }
 
 /*Section*/
@@ -67,14 +74,14 @@ section p{
 }
 
 .q1{
-    background: black url(imagens/background001.jpg) right center/cover no-repeat fixed;
+    background: black url(../imagens/background001.jpg) right center/cover no-repeat fixed;
     position: relative;
     height: 98vh;
 
 }
 
 .q1 p{
-    width: 320px;
+    width: 350px;
     margin: 0;
     position: absolute;
     top: 15%;
@@ -82,13 +89,13 @@ section p{
 }
     
 .q2{
-    background: black url(imagens/background002.jpg) right center/cover no-repeat fixed;
+    background: black url(../imagens/background002.jpg) right center/cover no-repeat fixed;
     position: relative;
     height: 98vh;
 }
 
 .q2 p{
-    width: 320px;
+    width: 350px;
     margin: 0;
     position: absolute;
     top: 15%;
